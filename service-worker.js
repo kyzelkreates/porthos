@@ -1,5 +1,5 @@
 // 4P3X Verse™ Portfolio — Service Worker
-const CACHE_NAME = '4p3x-verse-portfolio-v2';
+const CACHE_NAME = '4p3x-verse-portfolio-v2-contact35';
 const ASSETS = [
   './',
   './index.html',
